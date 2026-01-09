@@ -13,4 +13,5 @@ Pero bueno, ahora puedo decir que ya por fín lo subí y tengo pensado seguir mo
 <p> Dentro de este pdf viene lo que desarrollamos mi equipo y yo de ese momento para acreditar la materia de Programación Web.<br>
 Por motivos personales, tal como comenté en una publicación de mi cuenta de youtube, ya no formo parte del equipo con quien desarrollé este sitio, por ende las siguientes actualizaciones son completamente por parte mía. <br>
 De todas formas las mencionaré para dar credito a su trabajo. </p>
-[ProyectoInt_PWI (2).pdf](https://github.com/user-attachments/files/24529937/ProyectoInt_PWI.2.pdf)
+[ProyectoInt_PWI (2).pdf](https://github.com/user-attachments/files/24529955/ProyectoInt_PWI.2.pdf)
+
