@@ -8,10 +8,11 @@ Pero bueno, ahora puedo decir que ya por fín lo subí y tengo pensado seguir mo
     <li>Corrección de la fórmula para calculo de precios</li>
 </ul><br>
 <p>Con lo que respecta a mejorias y futuras actualizaciones eso sería todo.</p>
-
+<!--
 <h2>Documento del sitio</h2>
 <p> Dentro de este pdf viene lo que desarrollamos mi equipo y yo de ese momento para acreditar la materia de Programación Web.<br>
 Por motivos personales, tal como comenté en una publicación de mi cuenta de youtube, ya no formo parte del equipo con quien desarrollé este sitio, por ende las siguientes actualizaciones son completamente por parte mía. <br>
 De todas formas las mencionaré para dar credito a su trabajo. </p>
 [ProyectoInt_PWI (2).pdf](https://github.com/user-attachments/files/24529955/ProyectoInt_PWI.2.pdf)
 
+-->
